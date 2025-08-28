@@ -18,7 +18,7 @@ source .venv/bin/activate
 
 ## Q 429에러가 납니다. 
 
-<img width="2930" height="482" alt="image" src="https://github.com/user-attachments/assets/9dfce783-cb05-45f9-b2e4-6a9d1eef803c" />
+<img alt="image" src="https://github.com/user-attachments/assets/9dfce783-cb05-45f9-b2e4-6a9d1eef803c" />
 
 `Error 429: insufficient_quota` 이 에러는 OpenAI API 사용량 한도 초과 문제입니다. 
 
