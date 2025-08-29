@@ -13,5 +13,5 @@
 
 ## 48페이지 수정필요한 부분 
 
-<img width="960" height="490" alt="image" src="https://github.com/user-attachments/assets/8e165edf-105a-4ea5-9149-adb049b18779" />
+<img width="455" height="235" alt="image" src="https://github.com/user-attachments/assets/d30a4b5e-ddf1-4053-baaa-db8b9006cc82" />
 
