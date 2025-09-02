@@ -13,6 +13,7 @@
 | 86 | 코드박스 | ❸ 닫는괄호 누락 : print(type(result) | print(type(result)) | 
 | 87 | 3.1.2 코드 해설 부분 |  ❶ 부분의 model_provider 파라미터가 추가된 것 말고는 | ❶ 부분의 model_provider 파라미터 값이 변경된 것 말고는 | 
 | 94 | 두번째 코드 박스 | <img width="457" height="154" alt="image" src="https://github.com/user-attachments/assets/e9e367c3-fbeb-444e-a281-2e5228b07417" />  python 표시 누락됨 | python 표식 추가 | 
+| 99 | 첫째줄 | 현업에서는 JSON을 출력으로 사용하는 경우가 매우 많습니다. 그러므로 JSON을 출력하도록 하는 한 가지 예제만 더 살펴보겠습니다. | 현업에서는 구조화된 출력(structured output)을 사용하는 경우가 매우 많습니다. 그러므로 구조화된 형식으로 데이터를 출력하는 한 가지 예제만 더 살펴보겠습니다.  | 
 | 99 | 코드 박스 주석 | # 3 llm의 실행 결과가 `ModelReview` 타입으로 넘어옴 | # 3 llm의 실행 결과가 `MovieReview` 타입으로 넘어옴 | 
 | 107 | 코드 박스 주석 | # 3 단어 수 계산 | # 3 글자 수 계산 | 
 | 382 | - | `uv self upgrade` | `uv self update` |
