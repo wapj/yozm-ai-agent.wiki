@@ -9,6 +9,11 @@
 | 58 | #2 클로드 호출 영역 주석 | `#haiku로 바꿔` | `#haiku 사용`  |
 | 61 | 출력결과 | “앤트로픽”이 아니라 “앤트로픽”이 맞는 발음입니다. | “앤트로픽”이 아니라 “앤스로픽”이 맞는 발음입니다.| 
 | 63 | 코드박스 | ❹가 없이  ❸, ❺, ❻, ❼ 로 번호가 매겨져있음 | ❸, ❹, ❺, ❻ 으로 다시 넘버링 필요 | 
+| 86 | 코드박스 | ❸ 닫는괄호 누락 : print(type(result) | print(type(result)) | 
+| 87 | 3.1.2 코드 해설 부분 |  ❶ 부분의 model_provider 파라미터가 추가된 것 말고는 | ❶ 부분의 model_provider 파라미터 값이 변경된 것 말고는 | 
+| 94 | 두번째 코드 박스 | <img width="457" height="154" alt="image" src="https://github.com/user-attachments/assets/e9e367c3-fbeb-444e-a281-2e5228b07417" />  python 표시 누락됨 | python 표식 추가 | 
+| 99 | 코드 박스 주석 | # 3 llm의 실행 결과가 `ModelReview` 타입으로 넘어옴 | # 3 llm의 실행 결과가 `MovieReview` 타입으로 넘어옴 | 
+| 107 | 코드 박스 주석 | # 3 단어 수 계산 | # 3 글자 수 계산 | 
 | 382 | - | `uv self upgrade` | `uv self update` |
 
 
