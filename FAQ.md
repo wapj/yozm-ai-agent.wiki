@@ -60,16 +60,12 @@ Settings → Limits에서 monthly budget 증액
 ## OpenAI 를 무료로 사용할 수 없나요? 
 
 OpenAI는 유료입니다. 다만 일부 무료인 Gemini 모델을 사용할 수 있습니다. 예제코드는 여기 참고하세요.
+Gemini API 키 발급은 5장을 참고해주세요.
 
 https://github.com/wapj/yozm-ai-agent/blob/main/chapter1/hello_openai_with_gemini.py
 
 ```python
-import os
-from dotenv import load_dotenv
-from openai import OpenAI
-
-load_dotenv()
-
+# 생략 
 # GEMINI API 키 가져오기
 api_key = os.environ.get("GOOGLE_API_KEY")
 client = OpenAI(
@@ -93,14 +89,7 @@ def get_chat_completion(
     # 응답 텍스트 반환
     return response.choices[0].message.content
 
-
-if __name__ == "__main__":
-    # 사용자 입력 받기
-    user_prompt = input("AI에게 물어볼 질문을 입력하세요: ")
-    # AI 응답 받기
-    response = get_chat_completion(user_prompt)
-    print("\nAI 응답:")
-    print(response)
+# 생략
 ``` 
 
 
