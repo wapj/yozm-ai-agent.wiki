@@ -92,6 +92,7 @@ def get_chat_completion(
 # 생략
 ``` 
 
+관련 이슈링크 : https://github.com/wapj/yozm-ai-agent/issues/2
 
 
 
